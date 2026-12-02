@@ -3,134 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>法商小知识 - 2026-12-01</title>
+    <title>法商小知识 - 2026-12-02</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            background: #0a0a0a;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 20px;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-        }
-        .card {
-            width: 375px;
-            background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);
-            border-radius: 16px;
-            overflow: hidden;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
-        }
-        .header {
-            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
-            padding: 24px 20px;
-            text-align: center;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-        }
-        .tag {
-            font-size: 10px;
-            color: rgba(255, 255, 255, 0.4);
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 8px;
-        }
-        .title {
-            font-size: 32px;
-            font-weight: 700;
-            color: #ffffff;
-            letter-spacing: 4px;
-            margin-bottom: 4px;
-        }
-        .subtitle {
-            font-size: 12px;
-            color: rgba(255, 255, 255, 0.5);
-            letter-spacing: 1px;
-        }
-        .content {
-            padding: 24px 20px;
-        }
-        .topic {
-            font-size: 16px;
-            font-weight: 600;
-            color: #ffffff;
-            margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
-        }
-        .section {
-            margin-bottom: 20px;
-        }
-        .section-title {
-            font-size: 14px;
-            font-weight: 600;
-            color: #e8e8e8;
-            margin-bottom: 8px;
-            display: flex;
-            align-items: center;
-        }
-        .section-title::before {
-            content: "";
-            width: 4px;
-            height: 16px;
-            background: linear-gradient(180deg, #c9a96e 0%, #8b7355 100%);
-            margin-right: 10px;
-            border-radius: 2px;
-        }
-        .section-content {
-            font-size: 13px;
-            line-height: 1.8;
-            color: rgba(255, 255, 255, 0.7);
-            padding-left: 14px;
-        }
-        .highlight {
-            color: #c9a96e;
-            font-weight: 500;
-        }
-        .summary {
-            background: rgba(201, 169, 110, 0.1);
-            border-left: 3px solid #c9a96e;
-            padding: 16px;
-            margin-top: 24px;
-            border-radius: 0 8px 8px 0;
-        }
-        .summary-title {
-            font-size: 12px;
-            color: #c9a96e;
-            font-weight: 600;
-            margin-bottom: 8px;
-        }
-        .summary-content {
-            font-size: 13px;
-            color: rgba(255, 255, 255, 0.8);
-            line-height: 1.6;
-        }
-        .archive-banner {
-            display: flex; align-items: center; gap: 8px;
-            background: rgba(201,169,110,0.15);
-            border-left: 4px solid #c9a96e;
-            padding: 10px 20px; margin: 0 20px; border-radius: 0 8px 8px 0;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #0a0a0a; min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+        .card { width: 375px; background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%); border-radius: 16px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8); }
+        .header { background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%); padding: 24px 20px; text-align: center; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        .tag { font-size: 10px; color: rgba(255, 255, 255, 0.4); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+        .title { font-size: 32px; font-weight: 700; color: #ffffff; letter-spacing: 4px; margin-bottom: 4px; }
+        .subtitle { font-size: 12px; color: rgba(255, 255, 255, 0.5); letter-spacing: 1px; }
+        .content { padding: 24px 20px; }
+        .topic { font-size: 16px; font-weight: 600; color: #ffffff; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid rgba(255, 255, 255, 0.1); }
+        .section { margin-bottom: 20px; }
+        .section-title { font-size: 14px; font-weight: 600; color: #e8e8e8; margin-bottom: 8px; display: flex; align-items: center; }
+        .section-title::before { content: ""; width: 4px; height: 16px; background: linear-gradient(180deg, #c9a96e 0%, #8b7355 100%); margin-right: 10px; border-radius: 2px; }
+        .section-content { font-size: 13px; line-height: 1.8; color: rgba(255, 255, 255, 0.7); padding-left: 14px; }
+        .highlight { color: #c9a96e; font-weight: 500; }
+        .summary { background: rgba(201, 169, 110, 0.1); border-left: 3px solid #c9a96e; padding: 16px; margin-top: 24px; border-radius: 0 8px 8px 0; }
+        .summary-title { font-size: 12px; color: #c9a96e; font-weight: 600; margin-bottom: 8px; }
+        .summary-content { font-size: 13px; color: rgba(255, 255, 255, 0.8); line-height: 1.6; }
+        .archive-banner { display: flex; align-items: center; gap: 8px; background: rgba(201,169,110,0.15); border-left: 4px solid #c9a96e; padding: 10px 20px; margin: 0 20px; border-radius: 0 8px 8px 0; }
         .archive-banner .ab-icon { font-size: 18px; }
         .archive-banner .ab-text { font-size: 12px; color: #c9a96e; font-weight: 600; }
         .archive-banner .ab-link { font-size: 12px; color: #c9a96e; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
         .archive-banner .ab-link:hover { color: #fff; }
-        .disclaimer {
-            font-size: 9px;
-            color: rgba(255, 255, 255, 0.3);
-            padding: 12px 20px;
-            line-height: 1.5;
-            border-top: 1px solid rgba(255, 255, 255, 0.03);
-        }
-        @media print {
-            body {
-                background: #0a0a0a;
-            }
-        }
+        .disclaimer { font-size: 9px; color: rgba(255, 255, 255, 0.3); padding: 12px 20px; line-height: 1.5; border-top: 1px solid rgba(255, 255, 255, 0.03); }
+        @media print { body { background: #0a0a0a; } }
     </style>
 </head>
 <body>
@@ -139,36 +37,30 @@
             <div class="tag">JUST INTERNAL INFORMATION</div>
             <div class="title">每日一条法商小知识</div>
         </div>
-        
         <div class="content">
             <div class="archive-banner">
                 <span class="ab-icon">📋</span>
                 <span class="ab-text">往期回顾</span>
                 <a class="ab-link" href="archive.html">点击查看全部历史 →</a>
             </div>
-            <div class="topic">「房子还在按揭，能卖吗？」——《民法典》第 406 条：不用银行点头了，但「约定禁止转让」这四个字，能把门重新关上</div>
-            
+            <div class="topic">孤身一人走了，房子存款归谁？——民法典第 1160 条「无人继承遗产归国家」，和一张保单为什么能绕开它</div>
             <div class="section">
                 <div class="section-title">法条要点</div>
-                <div class="section-content">《民法典》第 406 条（2021-01-01 施行）：<br>「抵押期间，抵押人可以转让抵押财产。<span class="highlight">当事人另有约定的，按照其约定</span>。抵押财产转让的，<span class="highlight">抵押权不受影响</span>。」<br>第二款：抵押人转让抵押财产的，应当及时通知抵押权人；抵押权人能够证明转让可能损害抵押权的，可以请求将转让价款<span class="highlight">提前清偿债务或者提存</span>；价款超过债权数额的部分归抵押人，不足部分由债务人清偿。<br><br>⚠️ 老规矩已经作废：原《物权法》第 191 条要求「<span class="highlight">经抵押权人同意</span>才能转让」，已随民法典施行废止。<span class="highlight">今天卖带押的房子，不需要银行先点头</span>——抵押权是追着房子走的，房子到谁手里，银行的优先受偿权就跟到谁手里。<br><br>那「约定」到底有多大劲？《最高人民法院关于适用〈民法典〉有关担保制度的解释》（法释〔2020〕28 号）第 43 条分两种：<br>① <span class="highlight">约定了禁止/限制转让，但没登记</span>——转让合同有效，已经交付或登记了，物权变动也有效（除非能证明受让人知道这个约定）；银行只能找抵押人赔违约责任。<br>② <span class="highlight">约定了，而且登记了</span>——转让合同仍然有效，但<span class="highlight">转让不发生物权效力</span>，就是过不了户；除非受让人代偿债务把抵押权消灭掉。<br><br>落到保险上，是另一套规则：《保险法》第 48 条——事故发生时被保险人对保险标的没有保险利益的，<span class="highlight">不得请求赔偿</span>；第 49 条——保险标的转让的，<span class="highlight">受让人承继被保险人的权利和义务</span>，被保险人或受让人应当及时通知保险人，因转让导致危险程度显著增加的，保险人自收到通知之日起 30 日内可按约定增费或解约；未通知且因转让致危险显著增加而出险的，不赔。</div>
+                <div class="section-content">《民法典》第 1160 条：「<span class="highlight">无人继承又无人受遗赠的遗产，归国家所有，用于公益事业</span>；死者生前是集体所有制组织成员的，归所在集体所有制组织所有。」<br><br>谁来判断「没人继承」？第 1145 条给了四层顺位：①遗嘱执行人 → ②继承人推选 → ③继承人共同担任 → ④<span class="highlight">没有继承人或者继承人均放弃继承的，由被继承人生前住所地的民政部门或者村民委员会担任</span>。对遗产管理人的确定有争议，第 1146 条允许利害关系人申请法院指定；第 1147 条列了六项职责——清理遗产制作清单、报告情况、防止毁损灭失、处理债权债务、按遗嘱或法律分割遗产等。<br><br>所以「归国家」不是人一走就充公：民政部门接手后，要先公告查找继承人、排查债权债务，走「<span class="highlight">认定财产无主</span>」特别程序由法院发布为期一年的认领公告；公告期满仍无人主张，才由法院判决收归国有、用于公益事业。<br><br>而且先还债、后归国家。第 1159 条：分割遗产应当清偿被继承人依法应缴的税款和债务；第 1161 条：继承人以所得遗产实际价值为限清偿。<span class="highlight">资不抵债时，国家接管的可能只是一个负数</span>。<br><br>保险这一头，是另一套规则。《保险法》第 42 条：被保险人死亡后有三种情形，<span class="highlight">保险金作为遗产</span>——①没有指定受益人，或者受益人指定不明无法确定的；②受益人先于被保险人死亡，没有其他受益人的；③受益人依法丧失受益权或者放弃受益权，没有其他受益人的。受益人与被保险人在同一事件中死亡、不能确定先后顺序的，<span class="highlight">推定受益人死亡在先</span>。<br><br>⚠️ 版本提示：第 42 条原文写的是「依照《中华人民共和国继承法》的规定」，继承法已随民法典施行废止，现在由<span class="highlight">民法典继承编</span>承继，引用时要说清这一点。</div>
             </div>
-            
             <div class="section">
                 <div class="section-title">实务场景</div>
-                <div class="section-content">王姐要卖一套房，房贷还剩 180 万没还清。中介跟她说：得先找笔钱把贷款结清、注销抵押，才能过户——这叫「赎楼」，光过桥资金成本就得小两万。<br><br>这是老经验，现在不一定。按第 406 条，房子可以<span class="highlight">带押过户</span>：过户、重新设押、发新贷一次办完，旧贷款不用提前还。自然资源部、原银保监会《关于协同做好不动产「带押过户」便民利企服务的通知》（自然资发〔2023〕29 号）就是照第 406 条落地的，适用前提是<span class="highlight">按揭贷款未结清且当前无逾期</span>。<br><br>但有两种情况，门是关着的——通知里写得很清楚：<span class="highlight">不动产登记簿已经记载了禁止或限制转让的约定</span>，或者<span class="highlight">《民法典》施行前（2021-01-01 前）已经办了抵押登记</span>的，得当事人协商一致才能办。<br><br>真实案例一（新疆乌鲁木齐市头屯河区人民法院，2024 年）：闫某买张某的房子，总价 44 万，约定「张某注销抵押后再过户」。闫某付了 18 万余元、人也搬进去了，张某就是不去结清贷款，过户一直拖着。法院判：<span class="highlight">解除合同，退还购房款 18 万余元</span>。房子能带押过户，不等于卖方一定会去办。<br><br>真实案例二（重庆铜梁区人民法院，2026 年）：李某卖给张某 3 套房、总价 150 万，钱付清了却不过户。进了执行程序才发现，3 套房都有银行抵押，而且<span class="highlight">登记簿上明确记载了「禁止或限制转让」约定</span>——常规流程根本过不了户。最后是张某<span class="highlight">代为清偿剩余贷款本息</span>、注销抵押，才把产权拿下来。这就是第 43 条第 2 款的样子：约定登记了，转让不发生物权效力。<br><br>保险这一头，很多人是过户完就忘了。房子过户，家财险、企财险（厂房、设备）都该跟着办批改：法律上受让人是<span class="highlight">法定承继</span>，不用保险公司同意；但通知义务得履行，批单要把被保险人改成新业主。<br><br>还有一个更容易踩的坑：房子烧了、塌了，保险金不一定全归业主。《民法典》第 390 条——担保期间担保财产毁损、灭失或被征收，<span class="highlight">担保物权人可以就保险金、赔偿金、补偿金优先受偿</span>；被担保债权没到期的，也可以提存。担保制度解释第 42 条把这条落实成：抵押权人按原顺位优先受偿。也就是说，<span class="highlight">保险金在债权范围内先给银行</span>。</div>
+                <div class="section-content">上海一位美籍华人刘老先生，1930 年生，1948 年赴美留学后入美籍，上世纪 80 年代捐 100 万以父亲名义创办上海「刘湖涵教育基金会」，还在故乡南浔设慈善教育基金、向湖州图书馆捐古籍。晚年回上海定居，2023 年初病逝。终身未婚、无子女、没留遗嘱，境内几家外资银行的<span class="highlight">几百万存款成了「无人认领」的遗产</span>。唯一关联人是垫付后事的堂侄孙，但他没有继承人身份，既查不了老人的全部财产，也找不到还钱的对象。<br><br>2025 年，上海浦东新区人民法院判决：由老人生前居住地、逝世地的区民政部门担任遗产管理人（依据第 1145 条）。律师说，接下来先公告排查债务、用遗产优先清偿，再启动「认定财产无主」程序——法院发布<span class="highlight">一年认领公告</span>，期满仍无人认领，就按第 1160 条收归国家所有、用于公益事业。<br><br>另一桩是上海徐汇区的葛老伯案：终身未婚无子女，堂弟主张照顾多年要求继承。法院酌情判堂弟分得部分存款，房产由民政部门任遗产管理人，经一年无主财产公示期和第三方评估后收归国有——这是<span class="highlight">上海首例由民政部门申请的无主财产收归国有案</span>。<br><br>同样是无儿无女、孤身一人，如果生前买了一份写明「女儿某某 100%」的人寿保险，结局完全不同：身故保险金<span class="highlight">不属于遗产</span>，直接给付受益人，既不进公告程序、不用来还被保险人的债，也不存在「归国家」。这张保单靠的不是运气，就是第 42 条的反面——<span class="highlight">指定了明确的受益人，保险金就不走遗产那条路</span>。</div>
             </div>
-            
             <div class="section">
                 <div class="section-title">风险提示</div>
-                <div class="section-content">① <span class="highlight">「带押过户」不是法律术语</span>——它是登记＋金融政策层面的操作，能不能办、怎么办，看当地登记机构和贷款银行，三种模式（新旧抵押权组合／分段／抵押权变更）各行其道。别把政策当成法定权利去跟银行拍桌子。<br><br>② <span class="highlight">卖房前先去查登记簿</span>——不是看房产证，是看不动产登记簿上有没有「禁止或限制转让」的记载，以及抵押登记是哪一年办的。这一步省不得，签了合同才发现过不了户，赔的是违约金。<br><br>③ <span class="highlight">没通知保险人不等于保单作废，但风险是真的</span>——第 49 条第 4 款是有因果要求的：只有「因转让导致危险程度显著增加」而发生的保险事故才不赔，不是任何事故都一刀切拒赔（司法实践中保险公司举证不能而判赔的案例不少）。但反过来，房子已经不属于老业主，按第 48 条他对标的不再有保险利益；新业主没上批单，理赔时要额外举证自己承继了被保险人身份。<span class="highlight">两头都不踏实</span>——过户后 30 天内把批改办掉，成本几乎为零。<br><br>④ <span class="highlight">别把保险金当「多出来的一笔钱」</span>——有抵押的房子出险，第 390 条让银行在债权范围内优先拿走。跟客户讲家财险，这句必须说在前面，否则理赔时就是一场投诉。<br><br>⑤ <span class="highlight">别把第 49 条往人身保险上套</span>——第 49 条在「财产保险合同」一节。人身险保单的转让、质押是另一套规则：《保险法》第 34 条第 2 款，以死亡为给付条件的合同签发的保单，<span class="highlight">未经被保险人书面同意，不得转让或者质押</span>。</div>
+                <div class="section-content">① <span class="highlight">「归国家」不等于「立刻充公」，程序很长</span>——遗产管理人 → 公告查找继承人 → 认定财产无主一年公告 → 判决收归国有，中间还可能要先清偿债务税款。跟客户讲这条，别渲染成「国家来抢钱」。<br><br>② <span class="highlight">受益人写「法定」，不是最保险的做法</span>——按《保险法解释（三）》第 9 条（2020 修正），受益人约定为「法定」或「法定继承人」的，<span class="highlight">以民法典规定的法定继承人为受益人</span>。看着像指定了，但孤身一人、没有法定继承人时，这条就悬空了。真正能确定绕开遗产程序的，是写<span class="highlight">具体姓名＋身份证号＋份额比例</span>。<br><br>③ <span class="highlight">第 42 条只管「保险金算不算遗产」，不管「保单会不会被执行」</span>——它解决的是身故保险金的归属；投保人自己欠债时，保单现金价值能不能被执行，是另一套规则，别混为一谈。<br><br>④ <span class="highlight">指定受益人不是逃债工具</span>——明知有债务还转移财产、规避执行，债权人可依第 538、539 条行使撤销权。保险法商讲的是提前、合法、清晰的安排，不是事后藏钱。<br><br>⑤ <span class="highlight">法条引用带上版本</span>——第 42 条原文写「继承法」，早已随民法典施行废止；讲的时候补一句「现由民法典继承编承继」，专业度就在这儿。</div>
             </div>
-            
             <div class="summary">
                 <div class="summary-title">核心要点</div>
-                <div class="summary-content">第 406 条拆掉了「卖房先还贷」这道老门槛，但留了两个开关：一是「当事人另有约定」，二是这个约定有没有登记。没登记，挡不住过户，只能事后追违约；登记了，直接过不了户。<br><br>所以顺序是：<span class="highlight">先查登记簿，再签合同，最后别忘了给保单办批改</span>。房子过户是一件事，保单跟着走是另一件事，法律上它自动承继，程序上你不去办，出险时就得多跑一趟甚至多打一场官司。</div>
+                <div class="summary-content">孤身一人走了，房子存款不会「谁住谁要」，法律给的是一条完整链条：<span class="highlight">民政部门或村委会当遗产管理人 → 公告找人 → 认定财产无主 → 先还债 → 收归国有用于公益</span>。<br><br>但保险金是另一条道：<span class="highlight">只要明确指定了受益人，它就不是遗产</span>，直接给到人，不走继承、不用来还债、也不存在归国家。这就是「指定受益人」真正的意义——不是省一道手续，是换了一条完全不同的法律路径。而写「法定」看着省事，在孤身场景下恰恰最不保险。</div>
             </div>
         </div>
-        
         <div class="disclaimer">
             声明：本资讯内容仅供内部学习交流参考，不构成任何法律建议或投资建议。所涉观点或点评如非事实陈述，均为知识分享，不代表任何机构立场。任何决策请基于个人独立判断，并谨慎考虑自身实际情况。
             <br><br><a href="archive.html" style="color:rgba(255,255,255,0.2);text-decoration:none;font-size:10px;">历史回顾 →</a>
