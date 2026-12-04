@@ -3,32 +3,134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>法商小知识 - 2026-12-02</title>
+    <title>法商小知识 - 2026-12-04</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { background: #0a0a0a; min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-        .card { width: 375px; background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%); border-radius: 16px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8); }
-        .header { background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%); padding: 24px 20px; text-align: center; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
-        .tag { font-size: 10px; color: rgba(255, 255, 255, 0.4); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
-        .title { font-size: 32px; font-weight: 700; color: #ffffff; letter-spacing: 4px; margin-bottom: 4px; }
-        .subtitle { font-size: 12px; color: rgba(255, 255, 255, 0.5); letter-spacing: 1px; }
-        .content { padding: 24px 20px; }
-        .topic { font-size: 16px; font-weight: 600; color: #ffffff; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid rgba(255, 255, 255, 0.1); }
-        .section { margin-bottom: 20px; }
-        .section-title { font-size: 14px; font-weight: 600; color: #e8e8e8; margin-bottom: 8px; display: flex; align-items: center; }
-        .section-title::before { content: ""; width: 4px; height: 16px; background: linear-gradient(180deg, #c9a96e 0%, #8b7355 100%); margin-right: 10px; border-radius: 2px; }
-        .section-content { font-size: 13px; line-height: 1.8; color: rgba(255, 255, 255, 0.7); padding-left: 14px; }
-        .highlight { color: #c9a96e; font-weight: 500; }
-        .summary { background: rgba(201, 169, 110, 0.1); border-left: 3px solid #c9a96e; padding: 16px; margin-top: 24px; border-radius: 0 8px 8px 0; }
-        .summary-title { font-size: 12px; color: #c9a96e; font-weight: 600; margin-bottom: 8px; }
-        .summary-content { font-size: 13px; color: rgba(255, 255, 255, 0.8); line-height: 1.6; }
-        .archive-banner { display: flex; align-items: center; gap: 8px; background: rgba(201,169,110,0.15); border-left: 4px solid #c9a96e; padding: 10px 20px; margin: 0 20px; border-radius: 0 8px 8px 0; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #0a0a0a;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        .card {
+            width: 375px;
+            background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+        }
+        .header {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            padding: 24px 20px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .tag {
+            font-size: 10px;
+            color: rgba(255, 255, 255, 0.4);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .title {
+            font-size: 32px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 4px;
+            margin-bottom: 4px;
+        }
+        .subtitle {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.5);
+            letter-spacing: 1px;
+        }
+        .content {
+            padding: 24px 20px;
+        }
+        .topic {
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #e8e8e8;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        .section-title::before {
+            content: "";
+            width: 4px;
+            height: 16px;
+            background: linear-gradient(180deg, #c9a96e 0%, #8b7355 100%);
+            margin-right: 10px;
+            border-radius: 2px;
+        }
+        .section-content {
+            font-size: 13px;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.7);
+            padding-left: 14px;
+        }
+        .highlight {
+            color: #c9a96e;
+            font-weight: 500;
+        }
+        .summary {
+            background: rgba(201, 169, 110, 0.1);
+            border-left: 3px solid #c9a96e;
+            padding: 16px;
+            margin-top: 24px;
+            border-radius: 0 8px 8px 0;
+        }
+        .summary-title {
+            font-size: 12px;
+            color: #c9a96e;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .summary-content {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+        }
+        .archive-banner {
+            display: flex; align-items: center; gap: 8px;
+            background: rgba(201,169,110,0.15);
+            border-left: 4px solid #c9a96e;
+            padding: 10px 20px; margin: 0 20px; border-radius: 0 8px 8px 0;
+        }
         .archive-banner .ab-icon { font-size: 18px; }
         .archive-banner .ab-text { font-size: 12px; color: #c9a96e; font-weight: 600; }
         .archive-banner .ab-link { font-size: 12px; color: #c9a96e; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
         .archive-banner .ab-link:hover { color: #fff; }
-        .disclaimer { font-size: 9px; color: rgba(255, 255, 255, 0.3); padding: 12px 20px; line-height: 1.5; border-top: 1px solid rgba(255, 255, 255, 0.03); }
-        @media print { body { background: #0a0a0a; } }
+        .disclaimer {
+            font-size: 9px;
+            color: rgba(255, 255, 255, 0.3);
+            padding: 12px 20px;
+            line-height: 1.5;
+            border-top: 1px solid rgba(255, 255, 255, 0.03);
+        }
+        @media print {
+            body {
+                background: #0a0a0a;
+            }
+        }
     </style>
 </head>
 <body>
@@ -37,30 +139,36 @@
             <div class="tag">JUST INTERNAL INFORMATION</div>
             <div class="title">每日一条法商小知识</div>
         </div>
+        
         <div class="content">
             <div class="archive-banner">
                 <span class="ab-icon">📋</span>
                 <span class="ab-text">往期回顾</span>
                 <a class="ab-link" href="archive.html">点击查看全部历史 →</a>
             </div>
-            <div class="topic">孤身一人走了，房子存款归谁？——民法典第 1160 条「无人继承遗产归国家」，和一张保单为什么能绕开它</div>
+            <div class="topic">格式条款——保险合同里的&#x27;小字&#x27;有多重要？</div>
+            
             <div class="section">
                 <div class="section-title">法条要点</div>
-                <div class="section-content">《民法典》第 1160 条：「<span class="highlight">无人继承又无人受遗赠的遗产，归国家所有，用于公益事业</span>；死者生前是集体所有制组织成员的，归所在集体所有制组织所有。」<br><br>谁来判断「没人继承」？第 1145 条给了四层顺位：①遗嘱执行人 → ②继承人推选 → ③继承人共同担任 → ④<span class="highlight">没有继承人或者继承人均放弃继承的，由被继承人生前住所地的民政部门或者村民委员会担任</span>。对遗产管理人的确定有争议，第 1146 条允许利害关系人申请法院指定；第 1147 条列了六项职责——清理遗产制作清单、报告情况、防止毁损灭失、处理债权债务、按遗嘱或法律分割遗产等。<br><br>所以「归国家」不是人一走就充公：民政部门接手后，要先公告查找继承人、排查债权债务，走「<span class="highlight">认定财产无主</span>」特别程序由法院发布为期一年的认领公告；公告期满仍无人主张，才由法院判决收归国有、用于公益事业。<br><br>而且先还债、后归国家。第 1159 条：分割遗产应当清偿被继承人依法应缴的税款和债务；第 1161 条：继承人以所得遗产实际价值为限清偿。<span class="highlight">资不抵债时，国家接管的可能只是一个负数</span>。<br><br>保险这一头，是另一套规则。《保险法》第 42 条：被保险人死亡后有三种情形，<span class="highlight">保险金作为遗产</span>——①没有指定受益人，或者受益人指定不明无法确定的；②受益人先于被保险人死亡，没有其他受益人的；③受益人依法丧失受益权或者放弃受益权，没有其他受益人的。受益人与被保险人在同一事件中死亡、不能确定先后顺序的，<span class="highlight">推定受益人死亡在先</span>。<br><br>⚠️ 版本提示：第 42 条原文写的是「依照《中华人民共和国继承法》的规定」，继承法已随民法典施行废止，现在由<span class="highlight">民法典继承编</span>承继，引用时要说清这一点。</div>
+                <div class="section-content">《民法典》第496条：提供格式条款的一方应<span class="highlight">提示对方注意</span>免除或减轻其责任的条款，并按对方要求<span class="highlight">予以说明</span>。未履行提示说明义务的，对方可主张该条款<span class="highlight">不成为合同内容</span>。<br><br>第498条：对格式条款理解有争议→按<span class="highlight">通常理解</span>解释。有两种以上解释的→<span class="highlight">不利于提供方</span>的解释。<br><br>《保险法》第17条：保险人向投保人提供的投保单应<span class="highlight">附格式条款</span>。对免除保险人责任的条款，应<span class="highlight">作足以引起注意的提示</span>并<span class="highlight">明确说明</span>——未提示说明的，该条款不产生效力。<br><br>第30条：保险格式条款有争议→<span class="highlight">有利于被保险人和受益人的解释</span>。</div>
             </div>
+            
             <div class="section">
                 <div class="section-title">实务场景</div>
-                <div class="section-content">上海一位美籍华人刘老先生，1930 年生，1948 年赴美留学后入美籍，上世纪 80 年代捐 100 万以父亲名义创办上海「刘湖涵教育基金会」，还在故乡南浔设慈善教育基金、向湖州图书馆捐古籍。晚年回上海定居，2023 年初病逝。终身未婚、无子女、没留遗嘱，境内几家外资银行的<span class="highlight">几百万存款成了「无人认领」的遗产</span>。唯一关联人是垫付后事的堂侄孙，但他没有继承人身份，既查不了老人的全部财产，也找不到还钱的对象。<br><br>2025 年，上海浦东新区人民法院判决：由老人生前居住地、逝世地的区民政部门担任遗产管理人（依据第 1145 条）。律师说，接下来先公告排查债务、用遗产优先清偿，再启动「认定财产无主」程序——法院发布<span class="highlight">一年认领公告</span>，期满仍无人认领，就按第 1160 条收归国家所有、用于公益事业。<br><br>另一桩是上海徐汇区的葛老伯案：终身未婚无子女，堂弟主张照顾多年要求继承。法院酌情判堂弟分得部分存款，房产由民政部门任遗产管理人，经一年无主财产公示期和第三方评估后收归国有——这是<span class="highlight">上海首例由民政部门申请的无主财产收归国有案</span>。<br><br>同样是无儿无女、孤身一人，如果生前买了一份写明「女儿某某 100%」的人寿保险，结局完全不同：身故保险金<span class="highlight">不属于遗产</span>，直接给付受益人，既不进公告程序、不用来还被保险人的债，也不存在「归国家」。这张保单靠的不是运气，就是第 42 条的反面——<span class="highlight">指定了明确的受益人，保险金就不走遗产那条路</span>。</div>
+                <div class="section-content">王先生买了份重疾险，三年后查出某种癌症申请理赔。保险公司拒赔，理由是合同第23页第47行有一段小字：'本产品不保障以下特定类型的恶性肿瘤...'——其中包含王先生得的那种。<br><br>王先生起诉：①投保时保险公司<span class="highlight">没有人向我说明</span>免责条款 ②免责条款埋在几十页合同里用<span class="highlight">小字</span>写，没有引起注意。<br><br>法院认定：保险公司未尽到提示和明确说明义务→该免责条款<span class="highlight">不产生效力</span>→保险公司应当理赔。<br><br>对保险从业者的启示：卖保险时<span class="highlight">说清楚免责条款</span>不是让客户不买——是让理赔时条款有效。被认定'未尽说明义务'的反面后果是：法院判你没说明的条款无效，该赔的还得赔。</div>
             </div>
+            
             <div class="section">
                 <div class="section-title">风险提示</div>
-                <div class="section-content">① <span class="highlight">「归国家」不等于「立刻充公」，程序很长</span>——遗产管理人 → 公告查找继承人 → 认定财产无主一年公告 → 判决收归国有，中间还可能要先清偿债务税款。跟客户讲这条，别渲染成「国家来抢钱」。<br><br>② <span class="highlight">受益人写「法定」，不是最保险的做法</span>——按《保险法解释（三）》第 9 条（2020 修正），受益人约定为「法定」或「法定继承人」的，<span class="highlight">以民法典规定的法定继承人为受益人</span>。看着像指定了，但孤身一人、没有法定继承人时，这条就悬空了。真正能确定绕开遗产程序的，是写<span class="highlight">具体姓名＋身份证号＋份额比例</span>。<br><br>③ <span class="highlight">第 42 条只管「保险金算不算遗产」，不管「保单会不会被执行」</span>——它解决的是身故保险金的归属；投保人自己欠债时，保单现金价值能不能被执行，是另一套规则，别混为一谈。<br><br>④ <span class="highlight">指定受益人不是逃债工具</span>——明知有债务还转移财产、规避执行，债权人可依第 538、539 条行使撤销权。保险法商讲的是提前、合法、清晰的安排，不是事后藏钱。<br><br>⑤ <span class="highlight">法条引用带上版本</span>——第 42 条原文写「继承法」，早已随民法典施行废止；讲的时候补一句「现由民法典继承编承继」，专业度就在这儿。</div>
+                <div class="section-content">保险从业者自我保护：<br>① 免责条款<span class="highlight">逐条讲</span>，让客户在每一条旁签字确认'已了解'<br>② 留痕——录音、签字单、双录<br>③ <span class="highlight">不夸大保障范围</span>——你说的每一句话客户都可能在理赔时拿出来<br><br>消费者自我保护：<br>① 问清楚<span class="highlight">'哪些不赔'</span>比'保多少万'重要<br>② 拿到合同后翻到<span class="highlight">责任免除</span>章节先看<br>③ 如果销售说'什么都赔'但合同里有免责条款——信合同不信销售</div>
             </div>
+            
             <div class="summary">
                 <div class="summary-title">核心要点</div>
-                <div class="summary-content">孤身一人走了，房子存款不会「谁住谁要」，法律给的是一条完整链条：<span class="highlight">民政部门或村委会当遗产管理人 → 公告找人 → 认定财产无主 → 先还债 → 收归国有用于公益</span>。<br><br>但保险金是另一条道：<span class="highlight">只要明确指定了受益人，它就不是遗产</span>，直接给到人，不走继承、不用来还债、也不存在归国家。这就是「指定受益人」真正的意义——不是省一道手续，是换了一条完全不同的法律路径。而写「法定」看着省事，在孤身场景下恰恰最不保险。</div>
+                <div class="summary-content">保险合同里的小字——免责条款——不是印上去就能免责。保险公司必须逐条提示+明确说明，否则条款无效。对业务员来说：讲清楚免责条款=保护自己。对消费者来说：问'哪些不赔'比问'保多少'重要10倍。</div>
             </div>
         </div>
+        
         <div class="disclaimer">
             声明：本资讯内容仅供内部学习交流参考，不构成任何法律建议或投资建议。所涉观点或点评如非事实陈述，均为知识分享，不代表任何机构立场。任何决策请基于个人独立判断，并谨慎考虑自身实际情况。
             <br><br><a href="archive.html" style="color:rgba(255,255,255,0.2);text-decoration:none;font-size:10px;">历史回顾 →</a>
