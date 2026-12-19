@@ -3,32 +3,134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>法商小知识 - 2026-12-18</title>
+    <title>法商小知识 - 2026-12-19</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { background: #0a0a0a; min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-        .card { width: 375px; background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%); border-radius: 16px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8); }
-        .header { background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%); padding: 24px 20px; text-align: center; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
-        .tag { font-size: 10px; color: rgba(255, 255, 255, 0.4); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
-        .title { font-size: 32px; font-weight: 700; color: #ffffff; letter-spacing: 4px; margin-bottom: 4px; }
-        .subtitle { font-size: 12px; color: rgba(255, 255, 255, 0.5); letter-spacing: 1px; }
-        .content { padding: 24px 20px; }
-        .topic { font-size: 16px; font-weight: 600; color: #ffffff; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid rgba(255, 255, 255, 0.1); }
-        .section { margin-bottom: 20px; }
-        .section-title { font-size: 14px; font-weight: 600; color: #e8e8e8; margin-bottom: 8px; display: flex; align-items: center; }
-        .section-title::before { content: ""; width: 4px; height: 16px; background: linear-gradient(180deg, #c9a96e 0%, #8b7355 100%); margin-right: 10px; border-radius: 2px; }
-        .section-content { font-size: 13px; line-height: 1.8; color: rgba(255, 255, 255, 0.7); padding-left: 14px; }
-        .highlight { color: #c9a96e; font-weight: 500; }
-        .summary { background: rgba(201, 169, 110, 0.1); border-left: 3px solid #c9a96e; padding: 16px; margin-top: 24px; border-radius: 0 8px 8px 0; }
-        .summary-title { font-size: 12px; color: #c9a96e; font-weight: 600; margin-bottom: 8px; }
-        .summary-content { font-size: 13px; color: rgba(255, 255, 255, 0.8); line-height: 1.6; }
-        .archive-banner { display: flex; align-items: center; gap: 8px; background: rgba(201,169,110,0.15); border-left: 4px solid #c9a96e; padding: 10px 20px; margin: 0 20px; border-radius: 0 8px 8px 0; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #0a0a0a;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        .card {
+            width: 375px;
+            background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+        }
+        .header {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+            padding: 24px 20px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .tag {
+            font-size: 10px;
+            color: rgba(255, 255, 255, 0.4);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .title {
+            font-size: 32px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 4px;
+            margin-bottom: 4px;
+        }
+        .subtitle {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.5);
+            letter-spacing: 1px;
+        }
+        .content {
+            padding: 24px 20px;
+        }
+        .topic {
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #e8e8e8;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        .section-title::before {
+            content: "";
+            width: 4px;
+            height: 16px;
+            background: linear-gradient(180deg, #c9a96e 0%, #8b7355 100%);
+            margin-right: 10px;
+            border-radius: 2px;
+        }
+        .section-content {
+            font-size: 13px;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.7);
+            padding-left: 14px;
+        }
+        .highlight {
+            color: #c9a96e;
+            font-weight: 500;
+        }
+        .summary {
+            background: rgba(201, 169, 110, 0.1);
+            border-left: 3px solid #c9a96e;
+            padding: 16px;
+            margin-top: 24px;
+            border-radius: 0 8px 8px 0;
+        }
+        .summary-title {
+            font-size: 12px;
+            color: #c9a96e;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .summary-content {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+        }
+        .archive-banner {
+            display: flex; align-items: center; gap: 8px;
+            background: rgba(201,169,110,0.15);
+            border-left: 4px solid #c9a96e;
+            padding: 10px 20px; margin: 0 20px; border-radius: 0 8px 8px 0;
+        }
         .archive-banner .ab-icon { font-size: 18px; }
         .archive-banner .ab-text { font-size: 12px; color: #c9a96e; font-weight: 600; }
         .archive-banner .ab-link { font-size: 12px; color: #c9a96e; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
         .archive-banner .ab-link:hover { color: #fff; }
-        .disclaimer { font-size: 9px; color: rgba(255, 255, 255, 0.3); padding: 12px 20px; line-height: 1.5; border-top: 1px solid rgba(255, 255, 255, 0.03); }
-        @media print { body { background: #0a0a0a; } }
+        .disclaimer {
+            font-size: 9px;
+            color: rgba(255, 255, 255, 0.3);
+            padding: 12px 20px;
+            line-height: 1.5;
+            border-top: 1px solid rgba(255, 255, 255, 0.03);
+        }
+        @media print {
+            body {
+                background: #0a0a0a;
+            }
+        }
     </style>
 </head>
 <body>
@@ -37,30 +139,110 @@
             <div class="tag">JUST INTERNAL INFORMATION</div>
             <div class="title">每日一条法商小知识</div>
         </div>
+        
         <div class="content">
             <div class="archive-banner">
                 <span class="ab-icon">📋</span>
                 <span class="ab-text">往期回顾</span>
                 <a class="ab-link" href="archive.html">点击查看全部历史 →</a>
             </div>
-            <div class="topic">「养了十几年的孩子，能继承我的财产吗？」——民法典收养编：一张登记定终身，和保单受益人里那个「子女」的坑</div>
+            <div class="topic">谎称出险、故意撞车、小病大养——骗保的代价：《保险法》第 27 条，和它背后的《刑法》第 198 条</div>
+            
             <div class="section">
                 <div class="section-title">法条要点</div>
-                <div class="section-content">养子女算不算继承人？先给结论：「只要收养关系依法成立，养子女和亲生子女在继承上一模一样」。但「养了十几年」这四个字，法律未必认——关键就卡在一张登记上。<br><br><span class="highlight">《民法典》第1105条</span>写得很硬：收养应当向县级以上人民政府民政部门登记，<span class="highlight">收养关系自登记之日起成立</span>。注意是「成立」不是「生效」——没登记，法律上就没有收养关系。第1098条给收养人设了五道门槛：<span class="highlight">无子女或者只有一名子女、有抚养教育保护能力、未患医学上不宜收养的疾病、无不利违法犯罪记录、年满三十周岁</span>。第1100条再加一句：无子女的可收养两名，<span class="highlight">有子女的只能收养一名</span>（孤儿、残疾未成年人等除外）。<br><br><span class="highlight">一个高频误传必须纠正</span>：很多人以为「单身收养一定要比孩子大40岁」。错。<span class="highlight">第1102条</span>的原文是「无配偶者收养<span class="highlight">异性</span>子女，年龄相差四十周岁以上」——只管「无配偶＋异性」这一种；收养同性别子女、或夫妻共同收养，都没有这条40岁限制。<br><br>登记完之后的法律效果看<span class="highlight">第1111条</span>：自收养关系成立之日起，<span class="highlight">养父母与养子女间的权利义务，适用父母子女关系的规定</span>；而<span class="highlight">养子女与生父母以及其他近亲属间的权利义务，因收养关系的成立而消除</span>。继承编<span class="highlight">第1127条</span>把「子女」定义为含婚生、非婚生、<span class="highlight">养子女</span>和有扶养关系的继子女，并列为第一顺序继承人。<span class="highlight">一句话：登记一落地，养子女进养家继承圈、出生家继承圈同时关门</span>。<br><br>反过来也别忘：<span class="highlight">第1117条</span>规定收养关系解除后，<span class="highlight">养子女与养父母的义务即行消除，与生父母的权利义务自行恢复</span>（成年养子女是否恢复可协商）。继承资格跟着身份走，身份一变，资格就变。</div>
+                <div class="section-content"><b>一、先把两条最容易混的条文分开</b><br>
+同样是「没说清」，法律上有两套完全不同的规则：<br>
+· <b>《保险法》第 16 条</b>管的是<b>投保时</b>的如实告知义务——订立合同，保险人就保险标的或者被保险人的有关情况提出询问的，投保人应当如实告知。违反的，保险人可以解除合同，但受<b>第 16 条第 3 款「自合同成立之日起超过二年的，保险人不得解除合同」</b>（俗称不可抗辩）的限制。<br>
+· <b>《保险法》第 27 条</b>管的是<b>事后造假</b>——没出险谎称出险、故意制造事故、伪造材料夸大损失。这是<b>故意骗取保险金</b>，性质完全不同。<br>
+<span class="highlight">二年不可抗辩只锁第 16 条的告知瑕疵，管不到第 27 条的骗保。</span>这是本话题最高频的误读，先把这条界线划清。<br><br>
+
+<b>二、第 27 条四款原文</b><br>
+「未发生保险事故，被保险人或者受益人谎称发生了保险事故，向保险人提出赔偿或者给付保险金请求的，保险人有权解除合同，并不退还保险费。<br>
+投保人、被保险人故意制造保险事故的，保险人有权解除合同，不承担赔偿或者给付保险金的责任；除本法第四十三条规定外，不退还保险费。<br>
+保险事故发生后，投保人、被保险人或者受益人以伪造、变造的有关证明、资料或者其他证据，编造虚假的事故原因或者夸大损失程度的，保险人对其虚报的部分不承担赔偿或者给付保险金的责任。<br>
+投保人、被保险人或者受益人有前三款规定行为之一，致使保险人支付保险金或者支出费用的，应当退回或者赔偿。」<br>
+四款各管一件事：<b>第一款</b>——无中生有；<b>第二款</b>——自导自演；<b>第三款</b>——<span class="highlight">虚报的部分不赔，不是全案不赔</span>；<b>第四款</b>——拿到的要退回，花了保险公司的钱要赔。<br><br>
+
+<b>三、第二款那句「除本法第四十三条规定外」是什么意思</b><br>
+《保险法》<b>第 43 条第 1 款</b>：「投保人故意造成被保险人死亡、伤残或者疾病的，保险人不承担给付保险金的责任。投保人已交足二年以上保险费的，保险人应当按照合同约定向其他权利人退还保险单的现金价值。」<br>
+也就是说：投保人故意制造的是<b>人身保险事故</b>（被保险人死亡、伤残、疾病）时，走第 43 条——<span class="highlight">不赔，但已交足二年以上保费的，现金价值要退给「其他权利人」，不是一律不退</span>。第 27 条第 2 款说的「除第 43 条外不退保费」，指的就是这个例外。<br>
+第 43 条第 2 款另有一条：「受益人故意造成被保险人死亡、伤残、疾病的，或者故意杀害被保险人未遂的，该受益人丧失受益权。」——受益人下手的，这一份受益权直接归零，但其他受益人的权利不受影响。<br><br>
+
+<b>四、行政责任：第 174 条</b><br>
+「投保人、被保险人或者受益人有下列行为之一，进行保险诈骗活动，尚不构成犯罪的，依法给予行政处罚：（一）投保人故意虚构保险标的，骗取保险金的；（二）编造未曾发生的保险事故，或者编造虚假的事故原因或者夸大损失程度，骗取保险金的；（三）故意造成保险事故，骗取保险金的。」第 2 款把鉴定人、评估人、证明人一并纳入：故意提供虚假证明文件、为骗保提供条件的，同样处罚。<br>
+所以「不构成犯罪」不等于没事——<span class="highlight">够不上刑事门槛的，还有行政处罚</span>。<br><br>
+
+<b>五、刑事责任：《刑法》第 198 条保险诈骗罪</b><br>
+五种情形：<b>（一）</b>投保人故意虚构保险标的，骗取保险金；<b>（二）</b>对发生的保险事故编造虚假的原因或者夸大损失的程度；<b>（三）</b>编造未曾发生的保险事故；<b>（四）</b>故意造成财产损失的保险事故；<b>（五）</b>故意造成被保险人死亡、伤残或者疾病。<br>
+量刑三档：数额较大的，处五年以下有期徒刑或者拘役，并处一万元以上十万元以下罚金；数额巨大或者有其他严重情节的，处五年以上十年以下有期徒刑，并处二万元以上二十万元以下罚金；数额特别巨大或者有其他特别严重情节的，处十年以上有期徒刑，并处二万元以上二十万元以下罚金或者没收财产。<br>
+两个加重装置：<b>第 2 款</b>——有第（四）（五）项行为，同时构成其他犯罪的，依照<b>数罪并罚</b>的规定处罚（故意杀人骗保、放火骗保，就是两罪并罚）；<b>第 4 款</b>——保险事故的鉴定人、证明人、财产评估人故意提供虚假的证明文件，为他人诈骗提供条件的，以<b>保险诈骗的共犯</b>论处。<br>
+<b>立案追诉标准</b>：现行有效的是《最高人民检察院、公安部关于公安机关管辖的刑事案件立案追诉标准的规定（二）》（<b>2022 年 4 月 6 日修订</b>）<b>第 51 条</b>——进行保险诈骗活动，<span class="highlight">数额在五万元以上的，应予立案追诉</span>。（2010 年版第 56 条曾区分个人一万元、单位五万元，2022 年修订后统一为五万元。）<br><br>
+
+<b>六、从业人员这一侧的红线：第 131 条</b><br>
+《保险法》第 131 条列举保险代理人、保险经纪人及其从业人员在办理业务中的十项禁止行为，其中<b>第（九）项</b>直接点名——<span class="highlight">串通投保人、被保险人或者受益人，骗取保险金</span>。第（一）项「欺骗保险人、投保人、被保险人或者受益人」、第（六）项「伪造、擅自变更保险合同，或者为保险合同当事人提供虚假证明材料」也常与骗保勾连。违反的，依第 166 条由监管机构责令改正、处五万元以上三十万元以下罚款，情节严重的吊销业务许可证；构成犯罪的，依法追究刑事责任。<br>
+<span class="highlight">业务员帮着造假，不是「帮客户」，是把自己也搭进去。</span></div>
             </div>
+            
             <div class="section">
                 <div class="section-title">实务场景</div>
-                <div class="section-content">看两个法院公开的真实案子，只述案情与裁判口径、不引案号。<br><br><span class="highlight">案例一（陕西安康汉滨区法院，2026年11月公开）</span>：张小丽自幼由张强收养、随其共同生活，但<span class="highlight">一直没办收养登记</span>。张强去世后，张小丽以「养女」名义支取其存款、处置车辆。法院认定：<span class="highlight">收养关系自办理登记时成立，仅有事实收养行为，不产生法定收养、继承的效力</span>——没有法律上的养子女身份，就无权处置遗产。虽经调解返还部分财产了事，但结论很清楚：<span class="highlight">养了再多年，不登记＝没有继承权</span>。<br><br><span class="highlight">案例二（北京延庆区法院，《四喜》普法文章）</span>：剧中沈明珠是养女。法官释法：<span class="highlight">养子女对养父母适用父母子女规定，要尽法定赡养义务</span>；因收养成立，<span class="highlight">与生父母的权利义务消除，对生父母的赡养义务也一同消除</span>。这就把第1111条讲透了——权利义务是一对，进哪家门就对哪家负责。<br><br>这两个案子翻译成展业动作，就落到<span class="highlight">保单受益人那一栏</span>：很多人受益人写「子女」「儿子女儿」，或者干脆写「法定」。按<span class="highlight">《保险法解释（三）》第9条第（一）项</span>，受益人约定为「法定」或「法定继承人」的，<span class="highlight">以法定继承人为受益人</span>——而第一顺序法定继承人里的「子女」，<span class="highlight">就包含依法成立的养子女</span>。也就是说：<span class="highlight">你写「法定」，法律替你把养子女算进去</span>；你要是不想给养子女、只想给亲生孩子，光写「子女」两个字是不够的，必须写清姓名＋身份证号。反过来，若想定向给养子女，也<span class="highlight">别只写「养子某某」这种身份关系</span>——一旦将来收养关系解除、身份变化，按<span class="highlight">解释（三）第9条第（三）项</span>，姓名＋身份关系的约定在出险时身份变了，会被认定为未指定受益人，钱掉进<span class="highlight">《保险法》第42条</span>的遗产池。<span class="highlight">想给谁、不想给谁，都要落到姓名＋证件号，别让身份关系替你做主</span>。</div>
+                <div class="section-content"><b>场景一：没出险，硬说出险</b><br>
+车没剐蹭，报一个「停在小区被撞、对方逃逸」，想走车损险补漆；或者家里水管没爆，报个「意外漏水」走家财险。<br>
+依<b>第 27 条第 1 款</b>，保险人有权解除合同，<span class="highlight">并且不退还保险费</span>。这不是「补不补钱」的问题，是合同被解除、已交保费不退。<br><br>
+
+<b>场景二：自己造一个事故出来</b><br>
+「旧车想换新」故意把车开到树上；为了拿到高额身故金，先给家人投保再制造意外。<br>
+依<b>第 27 条第 2 款</b>，解除合同、不赔、不退保费；如果造成的是被保险人死亡、伤残、疾病，还要叠加<b>第 43 条</b>（已交足二年以上的，现金价值退给其他权利人）。同时，这类行为大概率直接落入《刑法》<b>第 198 条第 1 款第（四）项或第（五）项</b>，并依第 2 款<b>数罪并罚</b>。<br>
+<span class="highlight">「人财两空」在这里不是修辞，是结果</span>：保险金拿不到，还可能承担刑责。<br><br>
+
+<b>场景三：小病大养、小修大赔——夸大损失</b><br>
+住院单据上多挂几项检查、修车时把旧伤一起报进去、住院天数往后多写几天。<br>
+<b>第 27 条第 3 款</b>的落点是「<b>对其虚报的部分</b>不承担赔偿或者给付保险金的责任」——真实损失该赔的仍要赔，虚报的部分不赔；如果已经领到手，依第 4 款<b>应当退回</b>。金额够大的，还可能触犯《刑法》第 198 条第 1 款第（二）项。<br>
+很多人以为「只是多报一点点、不算骗保」，实际上定性看的是<b>是否故意虚构、虚报</b>，不是看金额是否「小」。<br><br>
+
+<b>场景四：「熬过两年就没事了」是个危险的误读</b><br>
+「不可抗辩」出自<b>第 16 条第 3 款</b>，原文是「自合同成立之日起超过二年的，保险人不得解除合同；发生保险事故的，保险人应当承担赔偿或者给付保险金的责任」。它解决的是<b>投保时的告知瑕疵</b>——比如投保时没提某项既往病史。<br>
+而<b>第 27 条</b>针对的是<b>出险后的造假</b>，是故意骗赔，<span class="highlight">两条条文各管一段，第 16 条第 3 款的二年限制并不为第 27 条的骗保行为兜底</span>。把「两年」当成骗保的护身符，方向从一开始就错了。<br><br>
+
+<b>场景五：业务员「帮忙想办法」</b><br>
+客户出险后，代理人指导客户「病历上别写这个病」「就说是在家摔的」——这类「指导」，落在《保险法》<b>第 131 条第（一）项（欺骗）</b>、<b>第（九）项（串通骗取保险金）</b>上；情节严重的，构成《刑法》第 198 条保险诈骗罪的<b>共犯</b>。对代理人而言，执业资格、公司处分、刑事责任是三重风险。<br>
+正确做法只有一条：如实提示客户按真实情况提交材料，把「能不能赔」交给核赔判断，不替客户设计事实。<br><br>
+
+<b>场景六：出具假材料的第三方</b><br>
+开假发票的、虚开诊断证明的、出具虚假车损评估的、帮人做伪证的鉴定人——<b>第 174 条第 2 款</b>把「鉴定人、评估人、证明人」列为可处罚对象；《刑法》<b>第 198 条第 4 款</b>更直接：故意提供虚假证明文件、为他人诈骗提供条件的，<b>以保险诈骗的共犯论处</b>。<br>
+<span class="highlight">「我只是帮忙开个证明」不是挡箭牌。</span><br><br>
+
+<b>场景七：正常理赔和骗保，界限在哪</b><br>
+· 材料真实、损失真实，只是对<b>赔多少</b>有分歧——这是理赔争议，走协商、投诉、诉讼，不涉及第 27 条。<br>
+· <b>编造</b>不存在的保险事故、<b>伪造变造</b>证明材料、<b>故意制造</b>事故——这才是第 27 条。<br>
+· 判断的锚点是<b>主观故意 + 客观造假</b>：对事实的认识错误、表述不准、材料不全，不等于骗保。<br><br>
+
+<b>场景八：把「赔得到」建立在合规上</b><br>
+理赔顺利的前提是投保时如实告知（第 16 条）、出险后如实报案和提交真实材料（第 22 条）、对核定结果有异议走第 23—25 条和争议解决程序。<span class="highlight">所有「走捷径」的方案，终点都在第 27 条。</span></div>
             </div>
+            
             <div class="section">
                 <div class="section-title">风险提示</div>
-                <div class="section-content">① <span class="highlight">「养了十几年」不是法律身份，登记才是</span>——第1105条：收养关系自登记之日起成立。事实收养、口头说好、办了酒席都不算。案例一里的张小丽就是血泪教训：共同生活十几年，没有登记，法院照样不认继承权。<br><br>② <span class="highlight">40周岁年龄差只针对「无配偶＋收养异性」</span>——第1102条。别把这条套到所有收养上，夫妻共同收养、收养同性子女都不受此限；同样别把第1098条的「30周岁」和它混为一谈，一个是收养人年龄下限，一个是特定情形的年龄差。<br><br>③ <span class="highlight">收养成立＝两头切换</span>——进养家、出生家。第1111条：对养父母适用父母子女规定、对生父母权利义务消除；继承上养子女是养家第一顺序继承人（第1127条），<span class="highlight">对生父母则不再享有法定继承权</span>（解释三第9条「法定继承人」口径同此）。讲客户听时别说「两头都能继承」，那是错的。<br><br>④ <span class="highlight">受益人写「法定」，养子女自动进来</span>——解释（三）第9条第（一）项，「法定/法定继承人」以法定继承人为受益人，其中「子女」含养子女。想排除或想指定，都要写姓名＋身份证号，别用「子女」「养子」这种身份标签。<span class="highlight">身份标签在出险时一旦和现实对不上，第9条第（三）项直接认定未指定</span>，身故金转遗产、先清税债（保险法第42条）。<br><br>⑤ <span class="highlight">收养关系解除后要回头改受益人</span>——第1117条身份一变，继承圈跟着变；此时保单里按旧身份写的受益人可能失灵。<span class="highlight">凡是家庭身份发生重大变化（结婚、离婚、收养、解除收养），都该顺手做一次受益人保全</span>（变更受益人须书面通知保险人并批注，保险法第41条）。</div>
+                <div class="section-content">⚠️ <b>第 16 条 ≠ 第 27 条。</b>前者管「投保时没说清」（违反如实告知义务），后者管「出险后造假」（故意骗赔）。主张、抗辩、后果都不一样，先说错条文，方向就反了。<br>
+⚠️ <b>「二年不可抗辩」不是骗保护身符。</b>第 16 条第 3 款的二年限制针对的是订立合同时的告知瑕疵，不能用来对抗第 27 条的骗保行为。<br>
+⚠️ <b>夸大损失也可能入刑。</b>第 27 条第 3 款只是「虚报部分不赔」，但《刑法》第 198 条第 1 款第（二）项把「夸大损失程度骗取保险金」单独列为一种保险诈骗情形，不是「少报一点没关系」。<br>
+⚠️ <b>第 27 条第 2 款有一个例外口子。</b>「除本法第四十三条规定外，不退还保险费」——投保人故意造成被保险人死亡、伤残、疾病的，已交足二年以上保费的，现金价值要退给其他权利人。别把「一律不退」说成绝对规则。<br>
+⚠️ <b>故意制造事故往往是一案变两案。</b>《刑法》第 198 条第 2 款：有第（四）（五）项行为同时构成其他犯罪的，数罪并罚。放火、故意杀人、故意伤害，与保险诈骗罪一起算。<br>
+⚠️ <b>立案追诉线是五万元。</b>依《立案追诉标准（二）》（2022 年修订）第 51 条，进行保险诈骗活动、数额在五万元以上的应予立案追诉。达不到刑事门槛的，还有第 174 条的行政处罚——<span class="highlight">不存在「数额不大就没事」</span>。<br>
+⚠️ <b>不构成犯罪 ≠ 不用退钱。</b>第 27 条第 4 款：致使保险人支付保险金或者支出费用的，应当退回或者赔偿。这笔民事责任独立于行政、刑事责任存在。<br>
+⚠️ <b>从业人员参与骗保是双罚。</b>第 131 条第（九）项「串通投保人、被保险人或者受益人，骗取保险金」是明令禁止行为；除行政处罚外，还可能被认定为保险诈骗罪的共犯。<br>
+✅ <b>动作一：投保时如实告知。</b>问到什么答什么，把既往病史、职业、车辆使用性质等如实填——这是第 16 条项下最省事也最有效的做法，把第 16 条第 3 款之外的隐患一起消化掉。<br>
+✅ <b>动作二：出险后只提交真实材料。</b>病历、票据、事故证明，一律按真实情况提供。缺材料可以补，造假补不回来。<br>
+✅ <b>动作三：对理赔结果不满，走争议程序。</b>协商、向监管投诉、仲裁或诉讼——《保险法》第 23—26 条、第 30 条给的都是正规通道，不必绕到第 27 条上去。<br>
+✅ <b>动作四：代理人守住一条线。</b>不替客户设计事实、不代签、不出具或转交虚假材料，如实告知客户「哪些能赔、哪些不能赔」。合规本身就是执业资格的保护。<br>
+✅ <b>动作五：把理赔预期管理放在销售环节。</b>签单时把责任免除、等待期、如实告知的后果讲清楚，客户出险时的第一反应就不会是「想办法」。<span class="highlight">骗保的起点，往往是销售时没讲透的那几句话。</span></div>
             </div>
+            
             <div class="summary">
                 <div class="summary-title">核心要点</div>
-                <div class="summary-content">一句话记住：<span class="highlight">养子女能不能继承，就看收养关系有没有依法登记——登记之日起成立（第1105条），成立后养子女进养家第一顺序继承圈、对生父母的权利义务同时消除（第1111条、第1127条）</span>。没登记，养了十几年也白养（汉滨区法院案例）。<br><br>最能打展业的一句话：<span class="highlight">受益人写「法定」，法律自动把养子女算进「子女」里（解释三第9条第（一）项）；想定向给谁、不给谁，都要写姓名＋身份证号，别用身份关系——身份一变就可能被认定未指定（第9条第（三）项），钱掉进第42条遗产池</span>。<span class="highlight">身份变了就改受益人，才显专业</span>。</div>
+                <div class="summary-content">骗保不是「理赔技巧」，是《保险法》和《刑法》双重规制的违法行为。《保险法》第 27 条分四款处理：①未发生保险事故谎称发生的，保险人有权解除合同并不退还保险费；②投保人、被保险人故意制造保险事故的，解除合同、不赔，除第 43 条规定外不退保险费；③以伪造、变造材料编造虚假事故原因或夸大损失程度的，保险人对<b>虚报的部分</b>不承担赔偿或者给付保险金的责任；④有前三款行为之一致使保险人支付保险金或支出费用的，应当退回或者赔偿。第 27 条第 2 款那句「除本法第四十三条规定外」，指的是投保人故意造成被保险人死亡、伤残、疾病时，已交足二年以上保费的，现金价值应退给其他权利人。行政责任见第 174 条（尚不构成犯罪的依法给予行政处罚），刑事责任见《刑法》第 198 条保险诈骗罪五种情形，最高可处十年以上有期徒刑；有第（四）（五）项行为同时构成其他犯罪的<b>数罪并罚</b>，鉴定人、证明人、财产评估人提供虚假证明文件的<b>以共犯论处</b>；立案追诉标准为《立案追诉标准（二）》（2022 年修订）第 51 条——数额在五万元以上。从业人员这一侧的红线在《保险法》第 131 条第（九）项：不得串通投保人、被保险人或者受益人骗取保险金。最需要说清的一条界线是：<span class="highlight">「二年不可抗辩」出自第 16 条第 3 款，只管投保时的告知瑕疵，管不到第 27 条的骗保行为</span>——把两年当成骗保护身符，是方向性错误。理赔要赔得顺，靠的是投保如实告知、出险如实报案、材料真实完整，而不是事后「想办法」。</div>
             </div>
         </div>
+        
         <div class="disclaimer">
             声明：本资讯内容仅供内部学习交流参考，不构成任何法律建议或投资建议。所涉观点或点评如非事实陈述，均为知识分享，不代表任何机构立场。任何决策请基于个人独立判断，并谨慎考虑自身实际情况。
             <br><br><a href="archive.html" style="color:rgba(255,255,255,0.2);text-decoration:none;font-size:10px;">历史回顾 →</a>
